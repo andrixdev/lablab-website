@@ -31,3 +31,4 @@ GitHub repo andrixdev/lablab-website, auto-deploy of master to alexandrix.com/la
 
 Printable A4 French poster for the mandatory notice on sexual and moral harassment (Code du travail L1153-5, L1152-4), reusing the site design; QR code to a page reachable only by its URL and the QR code.
 → print/affiche-vsst.* (white paper, site fonts and colours, generator and checker script) and the unlisted page fr/harcelement.html (French only, noindex, no menu link, not in the sitemap). URL is a placeholder until the final address is chosen.
+Follow-up: assuming everyone can scan, the contacts moved from the poster to the page (L1153-5 allows information "par tout moyen"; contacts change, the poster no longer needs reprinting). The poster now holds the title, a large QR code and one line describing the page.

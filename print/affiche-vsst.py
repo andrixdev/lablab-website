@@ -72,7 +72,7 @@ def render_and_check():
     inner = pymupdf.Rect(margin, margin, doc[0].rect.width - margin, doc[0].rect.height - margin)
     words = doc[0].get_text("words")
     text = " ".join(w[4] for w in words)
-    expected = ["HARCÈLEMENT", "L1152-4", "Médecin", "Inspection", "Défenseur", "09 69 39 00 00", "CSE", "222-33-2", URL]
+    expected = ["HARCÈLEMENT", "L1152-4", "Contacts utiles", "222-33-2", "plainte pénale", URL]
     inside = all(inner.contains(pymupdf.Rect(w[:4])) for w in words)
     codes = [r.text for r in zxingcpp.read_barcodes(img) if r.format == zxingcpp.BarcodeFormat.QRCode]
 

@@ -47,7 +47,7 @@
 
 .logo {
   width: auto;
-  height: 14mm;
+  height: 16mm;
   filter: brightness(0);
 }
 
@@ -61,7 +61,7 @@
 
 .title h1 {
   margin: 0 0 3mm;
-  font-size: 30pt;
+  font-size: 32pt;
   line-height: 1.15;
   letter-spacing: 0.02em;
 }
@@ -79,9 +79,9 @@
 
 .qr-frame {
   --c: var(--accent);
-  --l: 7mm;
-  width: 70mm;
-  padding: 8mm;
+  --l: 10mm;
+  width: 110mm;
+  padding: 11mm;
   background:
     linear-gradient(var(--c), var(--c)) top left / var(--l) 1.5px,
     linear-gradient(var(--c), var(--c)) top left / 1.5px var(--l),
@@ -101,56 +101,17 @@
 }
 
 .qr figcaption {
-  margin-top: 2mm;
-  font-size: 13pt;
+  margin-top: 3mm;
+  font-size: 15pt;
   font-weight: 400;
   letter-spacing: 0.02em;
-}
-
-/* Contacts: "Label :" and its details stay whole; when they don't fit on one line, the break falls after the colon. */
-.contacts {
-  width: 100%;
-  padding-block: 4mm;
-  border-block: 1px solid #ccc;
-}
-
-.contacts p {
-  margin: 0;
-}
-
-.contacts p + p {
-  margin-top: 2mm;
-}
-
-.label,
-.detail {
-  display: inline-block;
-  max-width: 100%;
-}
-
-.label {
-  color: var(--deep);
-  font-family: "Oswald", "Arial Narrow", sans-serif;
-  font-weight: 400;
-  letter-spacing: 0.03em;
-  text-transform: uppercase;
-}
-
-.note {
-  color: #555;
-}
-
-/* Placeholders to fill before printing: easy to spot. */
-.a-remplir {
-  padding-inline: 0.2em;
-  border-bottom: 1.5px dashed var(--warm);
-  background: hsl(28 95% 55% / 0.15);
-  font-weight: 400;
 }
 
 .legal {
   max-width: 160mm;
   margin: 0;
+  padding-top: 6mm;
+  border-top: 1px solid #ccc;
 }
 
 .legal a {
@@ -193,6 +154,6 @@
   }
 
   .qr-frame {
-    width: min(70mm, 100%);
+    width: min(110mm, 100%);
   }
 }

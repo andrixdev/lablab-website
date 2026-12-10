@@ -16,7 +16,7 @@ Static site for LABLAB: a gathering of independent artists, engineers and small 
 
 - `index.html`: concise one-pager (who we are, services, find us, residencies, partners, members, spaces, contact).
 - `about.html` (story, founders, values), `studio.html`, `members.html`, `partners.html`, `gallery.html`, `contact.html`, `legal.html`.
-- Unlisted, French only, noindex and not in the sitemap: `fr/harcelement.html` (legal texts and recourse on harassment, target of the poster's QR code) and the printable poster `print/affiche-vsst.html` (A4; `python print/affiche-vsst.py` regenerates its QR code from the URL constant, renders and checks the PDF; needs segno, zxing-cpp, playwright, pymupdf).
+- Unlisted, French only, noindex and not in the sitemap: `fr/harcelement.html` (contacts, legal texts and recourse on harassment, target of the poster's QR code; contacts live only there so they can change without reprinting) and the printable poster `print/affiche-vsst.html` (A4; `python print/affiche-vsst.py` regenerates its QR code from the URL constant, renders and checks the PDF; needs segno, zxing-cpp, playwright, pymupdf).
 - Assets: `assets/{fonts,icons,video,images/{logo,services,partners,people,spaces,gallery}}`. Showreel has a 640px phone version.
 - SEO: canonical URLs, `sitemap.xml` and `robots.txt` target https://lablab.studio/; JSON-LD LocalBusiness on the home page.
 
