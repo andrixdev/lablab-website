@@ -1,4 +1,5 @@
 # Uploads the site to alexandrix.com/lablab-new on every push to master (FTP).
+# print/*.py (poster generator) is not uploaded.
 # Needs four repository secrets: FTP_SERVER, FTP_USERNAME, FTP_PASSWORD, FTP_SERVER_DIR.
 name: Deploy
 
@@ -29,3 +30,4 @@ jobs:
             docs/**
             *.md
             TASKLOG.txt
+            print/*.py

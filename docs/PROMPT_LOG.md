@@ -26,3 +26,8 @@ Apply the new graphic design (input/NEW GRAPHIC DESIGN.png + codepen) as minor t
 
 GitHub repo andrixdev/lablab-website, auto-deploy of master to alexandrix.com/lablab-new; French translation; "LABLABers" renamed "members".
 → GitHub Action over FTP; fr/ folder with French file names and hreflang links.
+
+## 2026-12-10 — Harassment notice poster
+
+Printable A4 French poster for the mandatory notice on sexual and moral harassment (Code du travail L1153-5, L1152-4), reusing the site design; QR code to a page reachable only by its URL and the QR code.
+→ print/affiche-vsst.* (white paper, site fonts and colours, generator and checker script) and the unlisted page fr/harcelement.html (French only, noindex, no menu link, not in the sitemap). URL is a placeholder until the final address is chosen.

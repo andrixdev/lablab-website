@@ -1,0 +1,198 @@
+/* A4 poster on top of ../styles.css: same fonts, palette, offset frame and HUD corners, on white paper. */
+
+@page {
+  size: A4 portrait;
+  margin: 15mm;
+}
+
+* {
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+
+:root {
+  --ink: #000;
+  --paper: #fff;
+  --ring: var(--paper);
+  background: var(--bg-alt);
+}
+
+/* Sheet: the 180 × 267 mm printable area, inside 15 mm of paper on screen. */
+.sheet {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  gap: 4mm;
+  box-sizing: border-box;
+  width: 210mm;
+  height: 297mm;
+  margin: 2.5rem auto;
+  padding: 15mm;
+  overflow: hidden;
+  background: var(--paper);
+  color: var(--ink);
+  font: 300 12.5pt/1.45 "Middle Dot", "Overpass", sans-serif;
+  text-align: center;
+  box-shadow: 0 0 0 5px var(--bg-alt), -10px -10px 0 0 var(--deep);
+}
+
+.sheet a {
+  text-decoration: none;
+}
+
+.nowrap {
+  white-space: nowrap;
+}
+
+.logo {
+  width: auto;
+  height: 14mm;
+  filter: brightness(0);
+}
+
+/* Title in the identity's offset frame. */
+.title {
+  width: 170mm;
+  padding: 7mm 6mm 6mm;
+  border: 1.5px solid var(--ink);
+  box-shadow: 0 0 0 5px var(--ring), -10px -10px 0 0 var(--deep);
+}
+
+.title h1 {
+  margin: 0 0 3mm;
+  font-size: 30pt;
+  line-height: 1.15;
+  letter-spacing: 0.02em;
+}
+
+.title p {
+  margin: 0;
+  color: #444;
+  font-size: 11pt;
+}
+
+/* QR code with HUD corner brackets: three océan, one warm. */
+.qr {
+  margin: 0;
+}
+
+.qr-frame {
+  --c: var(--accent);
+  --l: 7mm;
+  width: 70mm;
+  padding: 8mm;
+  background:
+    linear-gradient(var(--c), var(--c)) top left / var(--l) 1.5px,
+    linear-gradient(var(--c), var(--c)) top left / 1.5px var(--l),
+    linear-gradient(var(--c), var(--c)) top right / var(--l) 1.5px,
+    linear-gradient(var(--c), var(--c)) top right / 1.5px var(--l),
+    linear-gradient(var(--c), var(--c)) bottom left / var(--l) 1.5px,
+    linear-gradient(var(--c), var(--c)) bottom left / 1.5px var(--l),
+    linear-gradient(var(--warm), var(--warm)) bottom right / var(--l) 1.5px,
+    linear-gradient(var(--warm), var(--warm)) bottom right / 1.5px var(--l);
+  background-repeat: no-repeat;
+}
+
+.qr-code {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.qr figcaption {
+  margin-top: 2mm;
+  font-size: 13pt;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+
+/* Contacts: "Label :" and its details stay whole; when they don't fit on one line, the break falls after the colon. */
+.contacts {
+  width: 100%;
+  padding-block: 4mm;
+  border-block: 1px solid #ccc;
+}
+
+.contacts p {
+  margin: 0;
+}
+
+.contacts p + p {
+  margin-top: 2mm;
+}
+
+.label,
+.detail {
+  display: inline-block;
+  max-width: 100%;
+}
+
+.label {
+  color: var(--deep);
+  font-family: "Oswald", "Arial Narrow", sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+.note {
+  color: #555;
+}
+
+/* Placeholders to fill before printing: easy to spot. */
+.a-remplir {
+  padding-inline: 0.2em;
+  border-bottom: 1.5px dashed var(--warm);
+  background: hsl(28 95% 55% / 0.15);
+  font-weight: 400;
+}
+
+.legal {
+  max-width: 160mm;
+  margin: 0;
+}
+
+.legal a {
+  font-weight: 400;
+  white-space: nowrap;
+}
+
+@media print {
+  :root {
+    color-scheme: light;
+    background: var(--paper);
+  }
+
+  .sheet {
+    width: auto;
+    height: 267mm;
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+  }
+}
+
+/* Small screens: let the sheet follow the window instead of keeping A4 proportions. */
+@media screen and (max-width: 230mm) {
+  .sheet {
+    width: auto;
+    height: auto;
+    margin: 1rem;
+    padding: 2rem 1.25rem;
+    gap: 2rem;
+  }
+
+  .title {
+    width: 100%;
+    padding: 1.25rem 1rem;
+  }
+
+  .title h1 {
+    font-size: 1.6rem;
+  }
+
+  .qr-frame {
+    width: min(70mm, 100%);
+  }
+}

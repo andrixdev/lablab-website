@@ -3,6 +3,7 @@ Log of tasks done, wip and to be done
 
 TODO (in priority order)
 - Studio technical details on the Studio page (EN + FR), once the equipment list arrives (see WAITING)
+- Harassment poster: set the final URL of fr/harcelement.html in print/affiche-vsst.py (URL, now https://example.org/harcelement), run it to regenerate the QR code and PDF, then print
 - Compact menu on mobile (the header wraps onto two lines)
 - Deploy security: switch from plain FTP to SFTP if the host offers it (FTP sends the password unencrypted)
 - Launch on https://lablab.studio/: point the deploy (or the domain) to the final host; canonical URLs, sitemap and robots.txt already target it
@@ -14,11 +15,13 @@ WAITING FOR ALEX (ask again)
 - Legal notice: publisher, publication director, host
 - Partner logos, white on transparent, same *-logo.png names (HeavyM, Métropole de Lyon, Villeurbanne, DRAC are text placeholders; Notch and TouchDesigner are dark)
 - Member pictures and up-to-date descriptions
+- Harassment poster contacts: occupational doctor (médecin du travail) and labour inspector (name, address, phone); harassment referent (if ≥ 250 employees) and CSE referent (if any) — orange placeholders in print/affiche-vsst.html
 
 WIP
 -
 
 DONE (newest first)
+- 2026-12-10 Mandatory harassment notice: printable A4 poster in French (print/affiche-vsst.html + .css + .pdf, site fonts and colours on white paper, inline QR code); print/affiche-vsst.py regenerates the QR code from one URL constant, renders the PDF and checks it (one A4 page, nothing clipped, QR decodes); hidden page fr/harcelement.html (QR target: full text of Code pénal art. 222-33 and 222-33-2, recourse) — no menu link, noindex, not in the sitemap
 - 2026-11-27 Coherence review of the task log and docs; fixed a stray space in the footer credit ("ANDRIX®")
 - 2026-11-27 Studio cube redrawn from a real 3D projection: 55° turn around the up axis (10° past the symmetric view), orange front edge near the centre, dashed lines on the true hidden edges
 - 2026-11-27 Footer credit "Website by ANDRIX®" / "Site réalisé par ANDRIX®"; tagline after the copyright hidden on small screens
