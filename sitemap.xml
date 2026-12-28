@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://lablab.studio/</loc></url>
-  <url><loc>https://lablab.studio/about.html</loc></url>
+  <url><loc>https://lablab.studio/a-propos.html</loc></url>
   <url><loc>https://lablab.studio/studio.html</loc></url>
-  <url><loc>https://lablab.studio/members.html</loc></url>
-  <url><loc>https://lablab.studio/partners.html</loc></url>
-  <url><loc>https://lablab.studio/gallery.html</loc></url>
+  <url><loc>https://lablab.studio/membres.html</loc></url>
+  <url><loc>https://lablab.studio/partenaires.html</loc></url>
+  <url><loc>https://lablab.studio/galerie.html</loc></url>
   <url><loc>https://lablab.studio/contact.html</loc></url>
-  <url><loc>https://lablab.studio/legal.html</loc></url>
-  <url><loc>https://lablab.studio/fr/</loc></url>
-  <url><loc>https://lablab.studio/fr/a-propos.html</loc></url>
-  <url><loc>https://lablab.studio/fr/studio.html</loc></url>
-  <url><loc>https://lablab.studio/fr/membres.html</loc></url>
-  <url><loc>https://lablab.studio/fr/partenaires.html</loc></url>
-  <url><loc>https://lablab.studio/fr/galerie.html</loc></url>
-  <url><loc>https://lablab.studio/fr/contact.html</loc></url>
-  <url><loc>https://lablab.studio/fr/mentions-legales.html</loc></url>
+  <url><loc>https://lablab.studio/mentions-legales.html</loc></url>
+  <url><loc>https://lablab.studio/en/</loc></url>
+  <url><loc>https://lablab.studio/en/about.html</loc></url>
+  <url><loc>https://lablab.studio/en/studio.html</loc></url>
+  <url><loc>https://lablab.studio/en/members.html</loc></url>
+  <url><loc>https://lablab.studio/en/partners.html</loc></url>
+  <url><loc>https://lablab.studio/en/gallery.html</loc></url>
+  <url><loc>https://lablab.studio/en/contact.html</loc></url>
+  <url><loc>https://lablab.studio/en/legal.html</loc></url>
 </urlset>

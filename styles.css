@@ -589,7 +589,7 @@ strong {
   font-size: 0.85rem;
 }
 
-/* Background images are set inline in the pages: url() resolves against the page, so it works from fr/ too. */
+/* Background images are set inline in the pages: url() resolves against the page, so it works from en/ too. */
 .contact {
   position: relative;
   padding-block: 10rem;

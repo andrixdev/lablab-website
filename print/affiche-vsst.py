@@ -16,7 +16,7 @@ import re
 import sys
 from pathlib import Path
 
-URL = "https://example.org/harcelement"  # Future address of fr/harcelement.html
+URL = "https://example.org/harcelement"  # Future address of harcelement.html
 
 HERE = Path(__file__).resolve().parent
 HTML = HERE / "affiche-vsst.html"

@@ -3,10 +3,11 @@ Log of tasks done, wip and to be done
 
 TODO (in priority order)
 - Studio technical details on the Studio page (EN + FR), once the equipment list arrives (see WAITING)
-- Harassment poster: set the final URL of fr/harcelement.html in print/affiche-vsst.py (URL, now https://example.org/harcelement), run it to regenerate the QR code and PDF, then print
+- Harassment poster: set the final URL of harcelement.html in print/affiche-vsst.py (URL, now https://example.org/harcelement), run it to regenerate the QR code and PDF, then print
 - Compact menu on mobile (the header wraps onto two lines)
 - Deploy security: switch from plain FTP to SFTP if the host offers it (FTP sends the password unencrypted)
 - Launch on https://lablab.studio/: point the deploy (or the domain) to the final host; canonical URLs, sitemap and robots.txt already target it
+- At launch, Google: keep the google-site-verification TXT record in the DNS of lablab.studio, get owner access to its Search Console, submit https://lablab.studio/sitemap.xml, redirect (301) the old /sitemap_index.xml and /page-sitemap.xml to it
 
 WAITING FOR ALEX (ask again)
 - Studio equipment list (for the technical details above)
@@ -15,12 +16,14 @@ WAITING FOR ALEX (ask again)
 - Legal notice: publisher, publication director, host
 - Partner logos, white on transparent, same *-logo.png names (HeavyM, Métropole de Lyon, Villeurbanne, DRAC are text placeholders; Notch and TouchDesigner are dark)
 - Member pictures and up-to-date descriptions
-- Harassment poster contacts: occupational doctor (médecin du travail) and labour inspector (name, address, phone); harassment referent (if ≥ 250 employees) and CSE referent (if any) — placeholders in fr/harcelement.html
+- Harassment poster contacts: occupational doctor (médecin du travail) and labour inspector (name, address, phone); harassment referent (if ≥ 250 employees) and CSE referent (if any) — placeholders in harcelement.html
 
 WIP
 -
 
 DONE (newest first)
+- 2026-12-28 SEO additions, from a comparison with the WordPress version of lablab.studio: robots preview directives, Twitter card, og:site_name, og:locale, WebSite JSON-LD, clearer home descriptions (400 m² lab, 100 m² studio for rent)
+- 2026-12-28 French moved to the root, English to en/ (links, canonical, hreflang, sitemap, docs); fixes the French home video poster path. Older entries below use the previous paths
 - 2026-12-10 Harassment poster simplified: contacts moved to fr/harcelement.html (updatable without reprinting), poster keeps title, large QR code and one line naming what is behind it
 - 2026-12-10 Mandatory harassment notice: printable A4 poster in French (print/affiche-vsst.html + .css + .pdf, site fonts and colours on white paper, inline QR code); print/affiche-vsst.py regenerates the QR code from one URL constant, renders the PDF and checks it (one A4 page, nothing clipped, QR decodes); hidden page fr/harcelement.html (QR target: full text of Code pénal art. 222-33 and 222-33-2, recourse) — no menu link, noindex, not in the sitemap
 - 2026-11-27 Coherence review of the task log and docs; fixed a stray space in the footer credit ("ANDRIX®")
