@@ -615,29 +615,29 @@ strong {
   color: var(--muted);
 }
 
-.footer-card {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
+.footer-main {
+  display: grid;
+  justify-items: center;
   gap: 2rem;
-  padding: 2rem 2.5rem;
-  border: 1.5px solid #fff;
   color: var(--text);
-  box-shadow: 0 0 0 5px var(--bg), -10px -10px 0 0 var(--accent);
+  text-align: center;
 }
 
-.footer-card > img {
+.footer-main > img {
   width: min(15rem, 100%);
 }
 
-.footer-card address {
-  text-align: right;
+.footer-main .social {
+  margin: 0;
 }
 
-.footer-card .social {
-  justify-content: flex-end;
-  margin: 1rem 0 0;
+.footer-main a {
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-main a:hover {
+  color: var(--accent);
 }
 
 .social {
